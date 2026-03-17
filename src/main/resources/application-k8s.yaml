@@ -1,0 +1,7 @@
+spring:
+  config:
+    activate:
+      on-profile: k8s
+
+  datasource:
+    url: jdbc:oracle:thin:@oracle-service:1521/XEPDB1

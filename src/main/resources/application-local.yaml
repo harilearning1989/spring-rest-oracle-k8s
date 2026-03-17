@@ -1,0 +1,7 @@
+spring:
+  config:
+    activate:
+      on-profile: local
+
+  datasource:
+    url: jdbc:oracle:thin:@localhost:31521/XEPDB1
