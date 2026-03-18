@@ -1,0 +1,25 @@
+namespace: demo-ns
+
+replicaCount: 1
+
+image:
+  repository: demo-app
+  tag: "104"
+  pullPolicy: Never   # IMPORTANT for local image
+
+container:
+  port: 8085
+
+service:
+  type: NodePort
+  port: 80
+  targetPort: 8085
+  nodePort: 30085
+
+config:
+  SPRING_PROFILES_ACTIVE: k8s
+  DB_URL: jdbc:oracle:thin:@oracle-service.hari-practiced:1521/XEPDB1
+  DB_USERNAME: practiced_user
+
+secret:
+  DB_PASSWORD: dudkrish1A

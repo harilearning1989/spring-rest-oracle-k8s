@@ -1,0 +1,7 @@
+kubectl create namespace demo-ns
+helm install demo-app ./ -n demo-ns
+helm install demo-app ./demo-app
+helm upgrade demo-app ./demo-app
+helm uninstall demo-app -n demo-ns
+kubectl get pods -n demo-ns
+kubectl get svc -n demo-ns

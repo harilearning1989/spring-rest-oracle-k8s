@@ -5,6 +5,6 @@ import java.time.LocalDate;
 public record EmployeeDto(
         Long empId,
         String empName,
-        LocalDate dob,
+        LocalDate hireDate,
         Double salary
 ) {}

@@ -44,7 +44,7 @@ public class EmployeeServiceImpl implements EmployeeService {
                 .orElseThrow(() -> new RuntimeException("Employee not found"));
 
         existing.setEmpName(dto.empName());
-        existing.setDob(dto.dob());
+        existing.setHireDate(dto.hireDate());
         existing.setSalary(dto.salary());
 
         return EmployeeMapper.toDto(repository.save(existing));

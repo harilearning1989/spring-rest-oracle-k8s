@@ -4,4 +4,4 @@ spring:
       on-profile: k8s
 
   datasource:
-    url: jdbc:oracle:thin:@oracle-service:1521/XEPDB1
+    url: jdbc:oracle:thin:@oracle-service.hari-practiced:1521/XEPDB1

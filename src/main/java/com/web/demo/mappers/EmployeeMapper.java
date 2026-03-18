@@ -10,7 +10,7 @@ public class EmployeeMapper {
         return new EmployeeDto(
                 emp.getEmpId(),
                 emp.getEmpName(),
-                emp.getDob(),
+                emp.getHireDate(),
                 emp.getSalary()
         );
     }
@@ -19,7 +19,7 @@ public class EmployeeMapper {
         Employee emp = new Employee();
         emp.setEmpId(dto.empId());
         emp.setEmpName(dto.empName());
-        emp.setDob(dto.dob());
+        emp.setHireDate(dto.hireDate());
         emp.setSalary(dto.salary());
         return emp;
     }
